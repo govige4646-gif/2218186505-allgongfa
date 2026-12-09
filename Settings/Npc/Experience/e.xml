@@ -1,0 +1,34 @@
+﻿<Experiences><List>
+
+	<Experience Name="Experiences2371">
+		<DisplayName>功法全开</DisplayName>
+		<Desc>功法全开</Desc>
+		<Point>0</Point>
+		<NpcSlot>0</NpcSlot>
+		<Gongs>
+			<li>God_Gong_1</li>
+			<li>God_Gong_2</li>
+			<li>God_Gong_3</li>
+			<li>Gong_3_Jin</li>
+			<li>Gong_5_Tu</li>
+			<li>Gong_7_Huo</li>
+			<li>Gong_2_Mu</li>
+			<li>Gong_6_Huo</li>
+			<li>Gong_11_Tu</li>
+			<li>Gong_9_Mu</li>
+			<li>Gong_10_Huo</li>
+			<li>Gong_8_Jin</li>
+			<li>Gong_1_Shui</li>
+                        <li>Gong_4_None</li>
+                        <li>Gong_12_None</li>
+                        <li>Body_Gong_1</li>
+                        <li>Body_Gong_2</li>
+                        <li>Body_Gong_3</li>
+                        <li>Body_Gong_5</li>
+		</Gongs>	
+		<Items>
+			<li Name= "Item_SoulCrystalYou" Count="5"/>
+		</Items>		
+	</Experience>
+
+</List></Experiences>
